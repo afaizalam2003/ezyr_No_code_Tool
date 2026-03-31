@@ -154,4 +154,4 @@ Key points to mention:
 
 ---
 
-**Built with ❤️ in 4 hours to demonstrate technical depth for the Ezyr Founding Engineer role.**
+**Built with ❤️ in 4 hours to demonstrate technical depth.**
