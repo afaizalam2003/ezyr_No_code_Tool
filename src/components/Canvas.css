@@ -1,0 +1,76 @@
+.canvas-container {
+  flex: 1;
+  background: #0f1117;
+  position: relative;
+}
+
+.react-flow-dark {
+  background: #0f1117;
+}
+
+.react-flow-dark .react-flow__node {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 0;
+  font-size: 14px;
+  color: #e2e8f0;
+}
+
+.react-flow-dark .react-flow__node.selected {
+  box-shadow: 0 0 0 2px #6366f1;
+}
+
+.react-flow-dark .react-flow__edge-path {
+  stroke: #475569;
+  stroke-width: 2;
+}
+
+.react-flow-dark .react-flow__edge.selected .react-flow__edge-path {
+  stroke: #6366f1;
+}
+
+.react-flow-dark .react-flow__edge.animated .react-flow__edge-path {
+  stroke: #6366f1;
+  stroke-width: 3;
+  animation: flowAnimation 1s ease-in-out infinite;
+}
+
+@keyframes flowAnimation {
+  0%, 100% {
+    stroke-dashoffset: 24;
+  }
+  50% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.react-flow-dark .react-flow__handle {
+  width: 14px;
+  height: 14px;
+  background: #a855f7;
+  border: 2px solid #1e293b;
+  box-shadow: 0 0 5px rgba(168, 85, 247, 0.5);
+  z-index: 100;
+}
+
+.react-flow-dark .react-flow__handle:hover {
+  background: #d946ef;
+  transform: scale(1.2);
+  transition: all 0.2s;
+}
+
+.react-flow-dark .react-flow__controls {
+  background: #1e293b;
+  border: 1px solid #334155;
+}
+
+.react-flow-dark .react-flow__controls-button {
+  background: #1e293b;
+  border-bottom: 1px solid #334155;
+  color: #e2e8f0;
+}
+
+.react-flow-dark .react-flow__controls-button:hover {
+  background: #334155;
+}
